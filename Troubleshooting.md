@@ -1,6 +1,6 @@
 Here is common list of troubleshooting if you encountering errors.
 
-# Console application won't start
+### Console application won't start
 For example if you can't load node socket service using
 
 `app/console nodesocket start` 
