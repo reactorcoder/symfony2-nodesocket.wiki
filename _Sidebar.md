@@ -1,0 +1,1 @@
+Additional questions, suggestions and ideas use GitHub [issue page](https://github.com/reactorcoder/symfony2-nodesocket/issues) section.
