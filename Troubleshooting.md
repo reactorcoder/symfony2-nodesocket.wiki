@@ -13,7 +13,7 @@ and returns error such as:
 
 than you need to setup properly configuration or is not activate in `app/console.yml` configuration. This example of configuration is on [Step 2](https://github.com/reactorcoder/symfony2-nodesocket#step-2-enable-the-bundle) documentation.
 
-### Load configuration not loaded
+### Configuration loader returns no extension
 
 Starting a service produces an error:
 
